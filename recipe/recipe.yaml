@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 2.2.0
+  version: "3.0.0"
 
 package:
   name: the_silver_searcher
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/ggreer/the_silver_searcher/archive/${{ version }}.tar.gz
-  sha256: 6a0a19ca5e73b2bef9481c29a508d2413ca1a0a9a5a6b1bd9bbd695a7626cbf9
+  sha256: 50febb843ebba736713e040a928089223dca49999d6b7bbbc9fecb90babac6ec
 
 build:
-  number: 1004
+  number: 0
   skip: win
 
 requirements:
